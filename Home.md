@@ -10,3 +10,12 @@ docker pull slatedocs/slate
 docker run --rm --name slate -p 4567:4567 -v {Drive Letter}:/{directory path}/source slatedocs/slate serve
 ```
 
+## Building
+From within the docker command line build the project.
+```
+bundle exec middleman build --clean
+```
+Then copy the build folder to the source folder is it is easily accessed from outside the container. 
+```
+cp -r build source/
+```
