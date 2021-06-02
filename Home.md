@@ -7,7 +7,7 @@ docker pull slatedocs/slate
 
 ### Windows
 ```
-docker run --rm --name slate -p 4567:4567 -v {Drive Letter}:/{directory path}/source slatedocs/slate serve
+docker run --rm --name slate -p 4567:4567 -v {Drive Letter}:/{directory path}/source:/srv/slate/source slatedocs/slate serve
 ```
 
 ## Building
